@@ -1,0 +1,18 @@
+# Compiled executables are distributed through GitHub Releases.
+*.exe
+*.pdb
+artifacts/
+bin/
+obj/
+
+# Local network and taskbar diagnostics.
+status.json
+taskbar-layout.txt
+*placement-error*.txt
+
+# Editor and OS files.
+.vs/
+.idea/
+*.user
+Thumbs.db
+Desktop.ini
